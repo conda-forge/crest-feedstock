@@ -82,6 +82,8 @@ requirements:
   host:
     - libblas
     - liblapack
+    - toml-f-devel * gfortran_*
+    - tblite-devel 0.8.* gfortran_*
   run:
     - xtb
 
