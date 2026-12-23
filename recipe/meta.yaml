@@ -9,7 +9,6 @@ source:
   - url: https://github.com/crest-lab/{{ name }}/archive/v{{ version }}.tar.gz
     sha256: ea674fdefb7cd1f09bc08db2e3c754574af2c12bd91f48495c2c6be4df8184cc
     patches:
-      - 0001-double-allocation.patch
 
   - folder: subprojects/toml-f
     sha256: e66d0e355a8a2e65fd5fc7cd4f00078dfbdbf1b3cc47b60f028c19467df4c337
