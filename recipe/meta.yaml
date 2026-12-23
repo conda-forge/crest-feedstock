@@ -78,6 +78,7 @@ requirements:
     - {{ compiler('fortran') }}
     - cmake
     - ninja
+    - pkgconf
     - libgomp  # [linux]
     - llvm-openmp  # [osx]
   host:
