@@ -64,6 +64,8 @@ build:
     - |
       cmake ${CMAKE_ARGS} \
             -DCMAKE_BUILD_TYPE=RelWithDebInfo \
+            -DTBLITE_FIND_METHOD=pkgconf \
+            -DTOMLF_FIND_METHOD=pkgconf \
             -DWITH_TESTS=OFF \
             -B build_dir \
             -GNinja
